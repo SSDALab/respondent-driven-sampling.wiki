@@ -52,3 +52,27 @@
     ...
   }
   ```
+
+# Option 2: Enter / Scan Referral Code and Code is Seed Code
+
+1. Create a survey document:
+  ```
+  "surveyCode": "scanned referral code / also == to surveyCode in the seed document",
+  "parentSurveyCode": "__SEED__",
+  // location object id where the survey is being entered and not the location of the seed document
+  "locationObjectId": {}
+  // Other properties as above.
+  ...
+  ```
+
+# Option 3: Enter / Scan Referral Code and Code is a Child Survey Code
+
+1. Create a survey document:
+  ```
+  "surveyCode": "scanned referral code / also exists in childSurveyCodes property of a survey document that we now call parent",
+  "parentSurveyCode": "surveyCode of the parent survey",
+  // location object id where the survey is being entered, and not the location of the seed document
+  "locationObjectId": {}
+  // Other properties as above.
+  ...
+  ```
