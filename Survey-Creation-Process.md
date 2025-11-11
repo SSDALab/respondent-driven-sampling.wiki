@@ -10,7 +10,7 @@
     },
     // A new and unique 8-character surveyCode that does not exist anywhere in the database
     "surveyCode": "73011716", 
-    // locationObjectId of the logged-in user
+    // locationObjectId of the survey
     "locationObjectId": {
       "$oid": "69025e5417e57c561a3bba0e"
     },
