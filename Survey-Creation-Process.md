@@ -53,7 +53,7 @@
   }
   ```
 
-# Option 2: Enter / Scan Referral Code and Code is Seed Code
+# Option 2: Enter / Scan Referral Code and Scanned Code is Seed Code
 
 1. Create a survey document:
   ```
@@ -65,7 +65,7 @@
   ...
   ```
 
-# Option 3: Enter / Scan Referral Code and Code is a Child Survey Code
+# Option 3: Enter / Scan Referral Code and Scanned Code is a Child Survey Code
 
 1. Create a survey document:
   ```
