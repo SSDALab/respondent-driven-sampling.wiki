@@ -57,7 +57,7 @@
 
 1. Create a survey document:
   ```
-  "surveyCode": "scanned referral code / also == to surveyCode in the seed document",
+  "surveyCode": "scanned referral code / also == to surveyCode in the seed document / isFallBack property of the seed document will be false ",
   "parentSurveyCode": "__SEED__",
   // location object id where the survey is being entered and not the location of the seed document
   "locationObjectId": {}
